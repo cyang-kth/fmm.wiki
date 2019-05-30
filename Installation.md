@@ -1,0 +1,44 @@
+### Requirements
+
+- Linux/Unix environment (tested on Ubuntu 14.04)
+- gcc >= 4.4 (gnu++11 used)
+- [GDAL](http://www.gdal.org/) >= 1.11.2: IO with ESRI shapefile, Geometry data type
+- [Boost Graph](http://www.boost.org/doc/libs/1_65_1/libs/graph/doc/index.html) >= 1.54.0: routing algorithms used in UBODT Generator
+- [Boost Geometry](http://www.boost.org/doc/libs/1_65_1/libs/geometry/doc/html/index.html) >= 1.54.0: Rtree, Geometry computation
+- [Boost Serialization](https://www.boost.org/doc/libs/1_66_0/libs/serialization/doc/index.html) >= 1.54.0: Serialization of UBODT in binary format
+
+The required libraries can be installed with
+
+    sudo apt-get install gdal-bin libgdal-dev libboost-dev libboost-serialization-dev
+
+### Installation
+
+Change to the project directory, open a terminal and run
+
+    make;make install
+
+It will build executable files under the `dist` folder:
+
+- `ubodt_gen`: the Upper bounded origin destination table (UBODT) generator (precomputation) program
+- `ubodt_gen_omp`: the parallel Upper bounded origin destination table (UBODT) generator (precomputation) program (currently only csv format is supported)
+- `fmm`: the map matching program (single processor)
+- `fmm_omp`: parallel map matching implemented with OpenMP.
+
+These executable files will be copied into the `~/bin` path, which should be added to the `PATH` variable by default.
+
+To manually add the `~/bin` path to `$PATH` variable, open a new terminal and run:
+
+    echo 'export PATH=$PATH:$HOME/bin' >> ~/.bashrc
+    source ~/.bashrc
+
+### Verfication of installation
+
+Open a new terminal and type `fmm`, you should see the following output:
+
+    ------------ Fast map matching (FMM) ------------
+    ------------     Author: Can Yang    ------------
+    ------------   Version: 2017.11.11   ------------
+    ------------     Applicaton: fmm     ------------
+    No configuration file supplied
+    A configuration file is given in the example folder
+    Run `fmm config.xml`
