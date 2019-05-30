@@ -3,7 +3,7 @@ Welcome to the fmm wiki!
 ***
 ## Table of Contents
 
-- [Install](#install)
+- [Install](/install)
 - [Run map matching](#run-map-matching)
 - [Run fmm in python](#run-fmm-in-python)
 - [Input and output](#input-and-output)
