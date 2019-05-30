@@ -8,7 +8,7 @@ The programs take configuration in xml format as input
     # Run map matching parallely (omp stands for OpenMP)
     fmm_omp fmm_config.xml
 
-Check the [example](https://github.com/cyang-kth/fmm/tree/master/example) folder for configuration file format.
+Check the [example](https://github.com/cyang-kth/fmm/tree/master/example) folder for two sample configuration files and [configuration](https://github.com/cyang-kth/fmm/wiki/Configuration) for documentation.
 
 ### Run map matching in python
 
@@ -34,4 +34,4 @@ print "Matched path edges",list(result.cpath)
 
 ```
 
-A demo is provided as [fmm_demo.ipynb](https://github.com/cyang-kth/fmm/blob/master/python/fmm_demo.ipynb). Check the folder [python](python) for more information.
+A demo is provided as [fmm_demo.ipynb](https://github.com/cyang-kth/fmm/blob/master/python/fmm_demo.ipynb). Check the folder [python](https://github.com/cyang-kth/fmm/tree/master/python) for more information.
