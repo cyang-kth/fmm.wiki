@@ -8,7 +8,7 @@ The programs take configuration in xml format as input
     # Run map matching parallely (omp stands for OpenMP)
     fmm_omp fmm_config.xml
 
-Check the [example](example) for configuration file format.
+Check the [example](https://github.com/cyang-kth/fmm/tree/master/example) folder for configuration file format.
 
 ### Run map matching in python
 
