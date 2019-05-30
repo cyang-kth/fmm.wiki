@@ -4,6 +4,8 @@ Welcome to the fmm wiki!
 
 - [Installation](https://github.com/cyang-kth/fmm/wiki/Installation)
 - [Run map matching](https://github.com/cyang-kth/fmm/wiki/Run-map-matching)
+    - [C++](https://github.com/cyang-kth/fmm/wiki/Run-map-matching#run-map-matching-in-bash)
+    - [Python](https://github.com/cyang-kth/fmm/wiki/Run-map-matching#run-map-matching-in-python)
 - [Input and output](https://github.com/cyang-kth/fmm/wiki/Input-and-output)
 - [Configuration](https://github.com/cyang-kth/fmm/wiki/Configuration)
 - [Example](https://github.com/cyang-kth/fmm/tree/master/example)
