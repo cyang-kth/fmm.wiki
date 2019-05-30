@@ -36,5 +36,6 @@ The output of program `fmm` is a CSV file containing the following information b
 
 By default, only `cpath` and `mgeom` are exported.
 
+<img src="https://github.com/cyang-kth/fmm/blob/master/demo1.png" width="600"/> 
 
 **Note**: In UBODT, the edge index is stored in `next_e`. However, in the final output, the element is exported as the id attribute of edge specified by the configuration `fmm_config>network>id`, which is a string value.
