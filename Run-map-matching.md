@@ -1,6 +1,8 @@
 ### Run map matching in bash
 The programs take configuration in xml format as input
 
+    # cd to the example folder
+    cd example
     # Run UBODT precomputation
     ubodt_gen ubodt_config.xml
     # Run map matching (Single processor)
@@ -12,7 +14,7 @@ Check the [example](https://github.com/cyang-kth/fmm/tree/master/example) folder
 
 ### Run map matching in python
 
-Run fmm in python can be as simple as:
+After installing the Python extension, run fmm in python can be as simple as:
 
 ```
 import fmm
