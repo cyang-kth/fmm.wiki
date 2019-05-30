@@ -1,6 +1,5 @@
 Welcome to the fmm wiki!
 
-***
 ## Table of Contents
 
 - [Installation](https://github.com/cyang-kth/fmm/wiki/Installation)
