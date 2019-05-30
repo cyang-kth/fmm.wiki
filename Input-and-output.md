@@ -1,6 +1,4 @@
-### Input and output
-
-#### Input
+### Input
 
 Two files should be prepared for the map matching program:
 
@@ -9,7 +7,7 @@ Two files should be prepared for the map matching program:
 
 For more details, please to refer to the [ubodt configuration](#configuration-of-ubodt_gen) and [fmm configuration](#configuration-of-fmm).
 
-#### Output
+### Output of ubodt_gen
 
 The output of program `ubodt_gen` is a CSV file or a Binary file, which is automatically detected from the file extension `csv` or `bin`. Binary file can be used to save space in case of a large road network.
 
@@ -20,6 +18,10 @@ The CSV file contains the following information:
 - prev_n: the previous node visited before target in the shortest path
 - next_e: the next **edge index** visited after source in the shortest path
 - distance: the shortest path distance
+
+**Note**: In UBODT, the edge index is stored in `next_e`. However, in the final output, the element is exported as the id attribute of edge specified by the configuration `fmm_config>network>id`, which is a string value.
+
+### Output of fmm 
 
 The output of program `fmm` is a CSV file containing the following information based on user specification:
 
@@ -34,8 +36,7 @@ The output of program `fmm` is a CSV file containing the following information b
 - tpath： sequence of ids, edges traversed between consecutive points, separated by `|`
 - mgeom： WKT Linestring, the geometry of the cpath
 
-By default, only `cpath` and `mgeom` are exported.
+By default, only `cpath` and `mgeom` are exported. The fields are illusrated by the image below. 
 
 <img src="https://github.com/cyang-kth/fmm/blob/master/demo1.png" width="600"/> 
 
-**Note**: In UBODT, the edge index is stored in `next_e`. However, in the final output, the element is exported as the id attribute of edge specified by the configuration `fmm_config>network>id`, which is a string value.
