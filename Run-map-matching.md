@@ -14,7 +14,7 @@ Check the [example](https://github.com/cyang-kth/fmm/tree/master/example) folder
 
 ### Run map matching in python
 
-After installing the Python extension, run fmm in python can be as simple as:
+After [installing python extension](https://github.com/cyang-kth/fmm/wiki/Installation-Python), run fmm in python can be as simple as:
 
 ```
 import fmm
