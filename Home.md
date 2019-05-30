@@ -3,12 +3,11 @@ Welcome to the fmm wiki!
 ***
 ## Table of Contents
 
-- [Install](/install)
-- [Run map matching](#run-map-matching)
-- [Run fmm in python](#run-fmm-in-python)
-- [Input and output](#input-and-output)
-- [Configuration](#configuration)
-- [Example](#example)
-- [Preprocess](preprocess)
-- [Performance measurement](#performance-measurement)
-- [Contact and citation](#contact-and-citation)
+- [Installation](https://github.com/cyang-kth/fmm/wiki/Installation)
+- [Run map matching](https://github.com/cyang-kth/fmm/wiki/Run-map-matching)
+- [Input and output](https://github.com/cyang-kth/fmm/wiki/Input-and-output)
+- [Configuration](https://github.com/cyang-kth/fmm/wiki/Configuration)
+- [Example](https://github.com/cyang-kth/fmm/tree/master/example)
+- [Preprocessing](https://github.com/cyang-kth/fmm/wiki/Preprocessing)
+- [Performance](https://github.com/cyang-kth/fmm/wiki/Performance)
+- [Contact and citation](https://github.com/cyang-kth/fmm/wiki/Contact-and-citation)
