@@ -7,7 +7,9 @@ The programs take configuration in xml format as input
     ubodt_gen ubodt_config.xml
     # Run map matching (Single processor)
     fmm fmm_config.xml
-    # Run map matching parallely (omp stands for OpenMP)
+
+    # Run the parallelized version 
+    ubodt_gen_omp ubodt_config.xml
     fmm_omp fmm_config.xml
 
 Check the [example](https://github.com/cyang-kth/fmm/tree/master/example) folder for two sample configuration files and [configuration](https://github.com/cyang-kth/fmm/wiki/Configuration) for documentation.
