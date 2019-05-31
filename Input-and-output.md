@@ -38,5 +38,5 @@ The output of program `fmm` is a CSV file containing the following information b
 
 By default, only `cpath` and `mgeom` are exported. The fields are illusrated by the image below. 
 
-<img src="https://github.com/cyang-kth/fmm/blob/master/demo1.png" width="600"/> 
+<img src="https://github.com/cyang-kth/fmm/blob/master/img/demo1.png" width="600"/> 
 
