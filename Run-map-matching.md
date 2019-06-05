@@ -14,6 +14,8 @@ The programs take configuration in xml format as input
 
 Check the [example](https://github.com/cyang-kth/fmm/tree/master/example) folder for two sample configuration files and [configuration](https://github.com/cyang-kth/fmm/wiki/Configuration) for documentation.
 
+If you want to write your own C++ program, you can check [fmm.cpp](https://github.com/cyang-kth/fmm/blob/master/app/fmm.cpp) for the detailed procedure of map matching. 
+
 ### Run map matching in python
 
 After [installing python extension](https://github.com/cyang-kth/fmm/wiki/Installation-Python), run fmm in python can be as simple as:
