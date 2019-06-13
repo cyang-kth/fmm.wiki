@@ -1,6 +1,6 @@
 ### Configuration
 
-Two example configuration files are given in the [example](example) folder.
+Two example configuration files are given in the [example](https://github.com/cyang-kth/fmm/tree/master/example) folder.
 
 - ubodt_config.xml: configuration file for the ubodt_gen program.
 - fmm_config.xml: configuration file for the fmm program
