@@ -43,6 +43,6 @@ Two example configuration files are given in the [example](https://github.com/cy
         - gps_error: gps error used in emission probability calculation (**the same spatial unit as the network file**)
     * output
         - fields: fields to be exported (if the `<fields>` is not specified, default fields will be cpath, mgeom)
-            + One or more elements in: ogeom, opath, error, offset, spdist, pgeom, cpath, tpath, mgeom. See [fmm_config.xml](https://github.com/cyang-kth/fmm/blob/master/example/fmm_config.xml) for an example
+            + One or more elements in: ogeom, opath, error, offset, spdist, pgeom, cpath, tpath, mgeom. See [outout format](https://github.com/cyang-kth/fmm/wiki/Input-and-output#output-of-fmm) for details and [fmm_config.xml](https://github.com/cyang-kth/fmm/blob/master/example/fmm_config.xml) for an example
             + all: all the above fields will be exported
         - file: the matched file
