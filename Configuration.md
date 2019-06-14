@@ -17,7 +17,7 @@ Two example configuration files are given in the [example](https://github.com/cy
     + parameters
         * delta: Upper bound of shortest path distance (**the same spatial unit as the network file**)
     + output
-        * file: output file in CSV format or Binary format, detected from the file extension (`csv` or `bin`) automatically.
+        * file: output file in CSV format or Binary format. The format is inferred from the file extension (`csv` or `bin`) automatically.
 
 :warning: **Delta** should be specified in the same spatial unit as the network file. If the reference system is WGS84 (in degree), then 1 degree of latitude or longitude equals to about 111km. It is suggested to try some small values first (e.g., 0.01 degree).
 
