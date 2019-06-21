@@ -49,6 +49,8 @@ Open a new terminal and type `fmm`, you should see the following output:
 
 ### Requirements
 
+In addition to the requirements of the c++ program, the python extension requires
+
 - Linux/Unix environment (tested on Ubuntu 14.04)
 - swig 4.0.0
 - Python 2.7
