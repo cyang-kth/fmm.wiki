@@ -1,4 +1,4 @@
-### Run map matching in bash
+### Run map matching in C++
 The programs take configuration in xml format as input
 
     # cd to the example folder
