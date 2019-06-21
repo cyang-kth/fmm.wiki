@@ -45,6 +45,8 @@ Open a new terminal and type `fmm`, you should see the following output:
     A configuration file is given in the example folder
     Run `fmm config.xml`
 
+To run the program, check [run map matching in C++](https://github.com/cyang-kth/fmm/wiki/Run-map-matching#run-map-matching-in-c). 
+
 ## Installation of Python program
 
 ### Requirements
