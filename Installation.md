@@ -77,7 +77,7 @@ Verification of installation
     python -c "import fmm"
 ```
 
-Check the jupyter notebook file [fmm_demo.ipynb](fmm_demo.ipynb) for a demo.
+Check the jupyter notebook file [fmm_demo.ipynb](https://github.com/cyang-kth/fmm/blob/master/python/fmm_demo.ipynb) for a demo.
 
 ### Swig installation
 
