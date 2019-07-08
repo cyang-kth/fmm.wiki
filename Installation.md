@@ -66,7 +66,7 @@ To install the python extension, run
     make
 ```
 
-Add the `dist` folder to the environment variable `PYTHONPATH`:
+Add the `dist` folder (Update the path `PATH_TO_DIST_FOLDER` below) to the environment variable `PYTHONPATH`:
 
 ```
     echo 'export PYTHONPATH=${PYTHONPATH}:PATH_TO_DIST_FOLDER' >> ~/.bashrc
