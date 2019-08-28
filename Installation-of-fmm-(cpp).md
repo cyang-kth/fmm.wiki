@@ -50,7 +50,37 @@ To run the program, check [run map matching in C++](https://github.com/cyang-kth
 
 ## Windows platform
 
+Tested on Win7 (64bit) with [cygwin](https://www.cygwin.com/) environment
 
+1. Install cygwin and apt-cyg
+
+After you have installed cygwin, open the cygwin-terminal and run the following scripts to install apt-cyg. 
+
+```
+  wget https://raw.githubusercontent.com/transcode-open/apt-cyg/master/apt-cyg
+  chmod +x apt-cyg
+  mv apt-cyg /usr/local/bin
+```
+
+2. Install the requirements
+
+```
+  apt-cyg install make gcc-g++ cmake gdal libboost-devel libgdal-devel eigen3
+```
+
+3. Build the program
+
+```
+  cd fmm
+  mkdir build
+  cd build
+  cmake -G "Unix Makefiles" ..
+```
+
+4. Check the output
+
+You can check the folder on your windows explorer at `c:\cygwin\home`	(`/home`
+directory in cygwin.)
 
 ## Mac platform
 
