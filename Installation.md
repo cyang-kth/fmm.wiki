@@ -8,17 +8,26 @@
 - [Boost Geometry](http://www.boost.org/doc/libs/1_65_1/libs/geometry/doc/html/index.html) >= 1.54.0: Rtree, Geometry computation
 - [Boost Serialization](https://www.boost.org/doc/libs/1_66_0/libs/serialization/doc/index.html) >= 1.54.0: Serialization of UBODT in binary format
 
-The required libraries can be installed with
+### Ubuntu 
 
-    sudo apt-get install gdal-bin libgdal-dev libboost-dev libboost-serialization-dev
+Install requirements with
 
-### Build and install
+```
+sudo apt-get install libboost-dev gdal-bin libgdal-dev libeigen3-dev
+```
 
-Change to the project directory, open a terminal and run
+Install the program with
 
-    make;make install
+```
+  # Under the project folder
+  mkdir build
+  cd build
+  cmake ..
+  make install
+```
 
-It will build executable files under the `dist` folder:
+
+It will build executable files under the `build` folder, which are installed to `/usr/local/bin`:
 
 - `ubodt_gen`: the Upper bounded origin destination table (UBODT) generator (precomputation) program
 - `ubodt_gen_omp`: the parallel Upper bounded origin destination table (UBODT) generator (precomputation) program.
