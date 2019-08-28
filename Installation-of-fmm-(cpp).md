@@ -1,6 +1,6 @@
 ## Requirements
 
-- C++ Compiler supporting c++11 
+- C++ Compiler supporting c++11 and OpenMP
 - [CMake](https://cmake.org/) >=3.5: cross platform building tools 
 - [GDAL](http://www.gdal.org/) >= 2.2: IO with ESRI shapefile, Geometry data type
 - [Boost Graph](http://www.boost.org/doc/libs/1_65_1/libs/graph/doc/index.html) >= 1.54.0: routing algorithms used in UBODT Generator
