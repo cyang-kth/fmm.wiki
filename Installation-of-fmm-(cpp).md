@@ -22,6 +22,7 @@ Install the program with
   mkdir build
   cd build
   cmake ..
+  make
   sudo make install
 ```
 
@@ -76,6 +77,7 @@ After you have installed cygwin, open the cygwin-terminal and run the following 
   mkdir build
   cd build
   cmake -G "Unix Makefiles" ..
+  make
   make install
 ```
 
@@ -106,7 +108,7 @@ corresponding to `/home` directory in cygwin.)
 
 Install requirements with
 ```
-  brew install -v boost gdal eigen
+  brew install boost gdal eigen libomp
 ```
 
 Install the program with
@@ -116,5 +118,6 @@ Install the program with
   mkdir build
   cd build
   cmake ..
+  make
   sudo make install
 ```
