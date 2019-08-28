@@ -1,8 +1,10 @@
 ## Table of Contents
 
-- [Installation](https://github.com/cyang-kth/fmm/wiki/Installation)
-    - [C++](https://github.com/cyang-kth/fmm/wiki/Installation#installation-of-c-program)
-    - [Python](https://github.com/cyang-kth/fmm/wiki/Installation#installation-of-python-program)
+- [Installation of fmm (c++) ](https://github.com/cyang-kth/fmm/wiki/Installation-of-fmm-(cpp))
+    - [Ubuntu](https://github.com/cyang-kth/fmm/wiki/Installation-of-fmm-(cpp)#ubuntu-platform)
+    - [Windows](https://github.com/cyang-kth/fmm/wiki/Installation-of-fmm-(cpp)#windows-platform)
+    - [Mac](https://github.com/cyang-kth/fmm/wiki/Installation-of-fmm-(cpp)#mac-platform)
+- [Installation of fmm (Python)](https://github.com/cyang-kth/fmm/wiki/Installation-of-fmm-(Python))
 - [Run map matching](https://github.com/cyang-kth/fmm/wiki/Run-map-matching)
     - [C++](https://github.com/cyang-kth/fmm/wiki/Run-map-matching#run-map-matching-in-c)
     - [Python](https://github.com/cyang-kth/fmm/wiki/Run-map-matching#run-map-matching-in-python)
