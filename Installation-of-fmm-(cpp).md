@@ -1,6 +1,7 @@
 ## Requirements
 
 - C++ Compiler supporting c++11 
+- [CMake](https://cmake.org/) >=3.5: cross platform building tools 
 - [GDAL](http://www.gdal.org/) >= 2.2: IO with ESRI shapefile, Geometry data type
 - [Boost Graph](http://www.boost.org/doc/libs/1_65_1/libs/graph/doc/index.html) >= 1.54.0: routing algorithms used in UBODT Generator
 - [Boost Geometry](http://www.boost.org/doc/libs/1_65_1/libs/geometry/doc/html/index.html) >= 1.54.0: Rtree, Geometry computation
