@@ -79,9 +79,27 @@ After you have installed cygwin, open the cygwin-terminal and run the following 
   make install
 ```
 
-4. Check the output
+4. Verification of installation
 
-You can check the folder on your windows explorer at `c:\cygwin\home`(
+In the cyg-win terminal, type
+```
+  fmm
+```
+
+You should see 
+
+```
+------------ Fast map matching (FMM) ------------
+------------     Author: Can Yang    ------------
+------------   Version: 2018.03.09   ------------
+------------     Applicaton: fmm     ------------
+No configuration file supplied
+A configuration file is given in the example folder
+Run `fmm config.xml`
+------------    Program finished     ------------
+```
+
+:bulb: You can check the folder on your windows explorer at `c:\cygwin\home`(
 corresponding to `/home` directory in cygwin.)
 
 ## Mac platform
