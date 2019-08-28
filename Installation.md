@@ -1,14 +1,12 @@
-## Installation of C++ program
+## Requirements
 
-### Requirements
-
-- gcc >= 4.4 (gnu++11 used)
+- C++ Compiler supporting c++11 
 - [GDAL](http://www.gdal.org/) >= 2.2: IO with ESRI shapefile, Geometry data type
 - [Boost Graph](http://www.boost.org/doc/libs/1_65_1/libs/graph/doc/index.html) >= 1.54.0: routing algorithms used in UBODT Generator
 - [Boost Geometry](http://www.boost.org/doc/libs/1_65_1/libs/geometry/doc/html/index.html) >= 1.54.0: Rtree, Geometry computation
 - [Boost Serialization](https://www.boost.org/doc/libs/1_66_0/libs/serialization/doc/index.html) >= 1.54.0: Serialization of UBODT in binary format
 
-### Ubuntu 
+## Ubuntu platform
 
 Install requirements with
 
@@ -36,11 +34,6 @@ It will build executable files under the `build` folder, which are installed to 
 
 These executable files will be copied into the `~/bin` path, which should be added to the `PATH` variable by default.
 
-To manually add the `~/bin` path to `$PATH` variable, open a new terminal and run:
-
-    echo 'export PATH=$PATH:$HOME/bin' >> ~/.bashrc
-    source ~/.bashrc
-
 ### Verfication of installation
 
 Open a new terminal and type `fmm`, you should see the following output:
@@ -54,6 +47,28 @@ Open a new terminal and type `fmm`, you should see the following output:
     Run `fmm config.xml`
 
 To run the program, check [run map matching in C++](https://github.com/cyang-kth/fmm/wiki/Run-map-matching#run-map-matching-in-c). 
+
+## Windows platform
+
+
+
+## Mac platform
+
+Install requirements with
+```
+  brew install -v boost gdal eigen
+```
+
+Install the program with
+
+```
+  # Under the project folder
+  mkdir build
+  cd build
+  cmake ..
+  make install
+```
+
 
 ## Installation of Python program
 
