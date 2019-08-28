@@ -21,7 +21,7 @@ Install the program with
   mkdir build
   cd build
   cmake ..
-  make install
+  sudo make install
 ```
 
 
@@ -52,7 +52,7 @@ To run the program, check [run map matching in C++](https://github.com/cyang-kth
 
 Tested on Win7 (64bit) with [cygwin](https://www.cygwin.com/) environment
 
-1. Install cygwin and apt-cyg
+1. Install [cygwin](https://www.cygwin.com/) and [apt-cyg](https://github.com/transcode-open/apt-cyg)
 
 After you have installed cygwin, open the cygwin-terminal and run the following scripts to install apt-cyg. 
 
@@ -62,7 +62,7 @@ After you have installed cygwin, open the cygwin-terminal and run the following 
   mv apt-cyg /usr/local/bin
 ```
 
-2. Install the requirements
+2. Install libraries using apt-cyg
 
 ```
   apt-cyg install make gcc-g++ cmake gdal libboost-devel libgdal-devel eigen3
@@ -71,16 +71,17 @@ After you have installed cygwin, open the cygwin-terminal and run the following 
 3. Build the program
 
 ```
-  cd fmm
+  # Under the fmm project folder
   mkdir build
   cd build
   cmake -G "Unix Makefiles" ..
+  make install
 ```
 
 4. Check the output
 
-You can check the folder on your windows explorer at `c:\cygwin\home`	(`/home`
-directory in cygwin.)
+You can check the folder on your windows explorer at `c:\cygwin\home`(
+corresponding to `/home` directory in cygwin.)
 
 ## Mac platform
 
