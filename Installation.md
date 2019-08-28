@@ -2,7 +2,6 @@
 
 ### Requirements
 
-- Linux/Unix environment (tested on Ubuntu 14.04)
 - gcc >= 4.4 (gnu++11 used)
 - [GDAL](http://www.gdal.org/) >= 2.2: IO with ESRI shapefile, Geometry data type
 - [Boost Graph](http://www.boost.org/doc/libs/1_65_1/libs/graph/doc/index.html) >= 1.54.0: routing algorithms used in UBODT Generator
