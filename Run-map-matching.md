@@ -18,7 +18,7 @@ If you want to write your own C++ program, you can check [fmm.cpp](https://githu
 
 ### Run map matching in python
 
-After [installing python extension](https://github.com/cyang-kth/fmm/wiki/Installation-Python), run fmm in python can be as simple as:
+After [installing python extension](https://github.com/cyang-kth/fmm/wiki/Installation-of-fmm-(Python)), run fmm in python can be as simple as:
 
 ```
 import fmm
