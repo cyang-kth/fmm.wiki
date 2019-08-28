@@ -2,8 +2,6 @@ Welcome to the fmm wiki!
 
 ## Table of Contents
 
-## Table of Contents
-
 - [Installation of fmm (c++) ](https://github.com/cyang-kth/fmm/wiki/Installation-of-fmm-(cpp))
     - [Ubuntu](https://github.com/cyang-kth/fmm/wiki/Installation-of-fmm-(cpp)#ubuntu-platform)
     - [Windows](https://github.com/cyang-kth/fmm/wiki/Installation-of-fmm-(cpp)#windows-platform)
