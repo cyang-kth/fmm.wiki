@@ -12,7 +12,7 @@
 Install requirements with
 
 ```
-sudo apt-get install libboost-dev gdal-bin libgdal-dev libeigen3-dev
+sudo apt-get install libboost-dev libboost-serialization-dev gdal-bin libgdal-dev libeigen3-dev
 ```
 
 Install the program with
