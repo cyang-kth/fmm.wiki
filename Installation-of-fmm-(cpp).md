@@ -67,7 +67,7 @@ After you have installed cygwin, open the cygwin-terminal and run the following 
 2. Install libraries using apt-cyg
 
 ```
-  apt-cyg install make gcc-g++ cmake gdal libboost-devel libgdal-devel eigen3
+  apt-cyg install make gcc-g++ cmake gdal libboost-devel libgdal-devel
 ```
 
 3. Build the program
@@ -108,7 +108,7 @@ corresponding to `/home` directory in cygwin.)
 
 Install requirements with
 ```
-  brew install boost gdal eigen libomp
+  brew install boost gdal libomp
 ```
 
 Install the program with
