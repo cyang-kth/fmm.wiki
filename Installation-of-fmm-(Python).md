@@ -1,38 +1,39 @@
 ## Installation of Python program
 
-### Requirements
-
-In addition to the requirements of the c++ program, the python extension requires
+#### Requirements
 
 - Linux/Unix environment (tested on Ubuntu 14.04)
 - swig 4.0.0
 - Python 2.7
 
-### Installation
+#### Installation
 
-To install the python extension, run
+To install the python extension, under the project folder run
 
 ```
     cd python
+    mkdir build
+    cd build
+    cmake ..
     make
 ```
 
-Add the `dist` folder (Update the path `PATH_TO_DIST_FOLDER` below) to the environment variable `PYTHONPATH`:
+Add the `build` folder to the environment variable `PYTHONPATH`:
 
 ```
-    echo 'export PYTHONPATH=${PYTHONPATH}:PATH_TO_DIST_FOLDER' >> ~/.bashrc
+    echo 'export PYTHONPATH=${PYTHONPATH}:PATH_TO_BUILD_FOLDER' >> ~/.bashrc
     source ~/.bashrc
 ```
 
-Verification of installation
+#### Verification of installation
+
+Under the `python` folder in the project run
 
 ```
-    python -c "import fmm"
+    python fmm_test.py
 ```
 
-Check the jupyter notebook file [fmm_demo.ipynb](https://github.com/cyang-kth/fmm/blob/master/python/fmm_demo.ipynb) for a demo.
-
-### Swig installation
+#### Swig installation
 
 Install SWIG, download the swig file as swig-4.0.0.tar.gz
 
