@@ -7,7 +7,7 @@
 - [Boost Geometry](http://www.boost.org/doc/libs/1_65_1/libs/geometry/doc/html/index.html) >= 1.54.0: Rtree, Geometry computation
 - [Boost Serialization](https://www.boost.org/doc/libs/1_66_0/libs/serialization/doc/index.html) >= 1.54.0: Serialization of UBODT in binary format
 
-## Ubuntu platform
+## Ubuntu platform (tested with 16.04)
 
 Install requirements with
 
