@@ -18,7 +18,7 @@ To install the python extension, under the project folder run
     make
 ```
 
-Add the `build` folder to the environment variable `PYTHONPATH` (set the `PATH_TO_BUILD_FOLDER` below to the absolute path of the `build` folder, e.g., `fmm/python/build`):
+Add the `build` folder to the environment variable `PYTHONPATH` (set the `PATH_TO_BUILD_FOLDER` below to the absolute path of the `build` folder, e.g., `/home/Administrator/workspace/fmm/python/build`):
 
 ```
     echo 'export PYTHONPATH=${PYTHONPATH}:PATH_TO_BUILD_FOLDER' >> ~/.bashrc
