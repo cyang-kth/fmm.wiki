@@ -29,7 +29,7 @@ apt-cyg install swig python-devel
     make
 ```
 
-2. Add the `build` folder to the environment variable `PYTHONPATH` (set the `PATH_TO_BUILD_FOLDER` below to the absolute path of the `build` folder, e.g., `/home/Administrator/workspace/fmm/python/build`):
+2. Add the `build` folder to the environment variable `PYTHONPATH` (set the `PATH_TO_BUILD_FOLDER` below to the **absolute path** of the `build` folder, e.g., `/home/Administrator/workspace/fmm/python/build`, you can run `pwd` to check the absolute path of a folder):
 
 ```
     echo 'export PYTHONPATH=${PYTHONPATH}:PATH_TO_BUILD_FOLDER' >> ~/.bashrc
