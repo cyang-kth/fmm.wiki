@@ -19,7 +19,7 @@ apt-cyg install swig python-devel
 
 #### Installation
 
-To install the python extension, under the project folder run
+1. To install the python extension, under the project folder run
 
 ```
     cd python
@@ -29,7 +29,7 @@ To install the python extension, under the project folder run
     make
 ```
 
-Add the `build` folder to the environment variable `PYTHONPATH` (set the `PATH_TO_BUILD_FOLDER` below to the absolute path of the `build` folder, e.g., `/home/Administrator/workspace/fmm/python/build`):
+2. Add the `build` folder to the environment variable `PYTHONPATH` (set the `PATH_TO_BUILD_FOLDER` below to the absolute path of the `build` folder, e.g., `/home/Administrator/workspace/fmm/python/build`):
 
 ```
     echo 'export PYTHONPATH=${PYTHONPATH}:PATH_TO_BUILD_FOLDER' >> ~/.bashrc
@@ -46,22 +46,9 @@ Run (from the `build` folder)
     python fmm_test.py
 ```
 
-#### Swig installation
+#### Some screenshots
 
-Run 
-```
-sudo apt-get install swig
-```
-
-Verification of installation
-
-```
-$ swig -version
-SWIG Version 4.0.0
-Compiled with g++ [x86_64-pc-linux-gnu]
-Configured options: +pcre
-Please see http://www.swig.org for reporting bugs and further information
-```
+![Screenshot](https://i.ibb.co/Q7VGVG5/Screenshot-from-2019-11-04-14-30-16.png)
 
 #### Common error with installation
 
