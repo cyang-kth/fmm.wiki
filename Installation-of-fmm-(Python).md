@@ -37,14 +37,9 @@ Run (from the `build` folder)
 
 #### Swig installation
 
-Install SWIG, download the swig file as swig-4.0.0.tar.gz
-
+Run 
 ```
-tar -xf swig-4.0.0.tar.gz
-cd swig-4.0.0/
-./configure
-sudo make
-sudo make install
+sudo apt-get install swig
 ```
 
 Verification of installation
