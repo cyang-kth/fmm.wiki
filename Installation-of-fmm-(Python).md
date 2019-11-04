@@ -27,9 +27,11 @@ Add the `build` folder to the environment variable `PYTHONPATH` (set the `PATH_T
 
 #### Verification of installation
 
-Under the `python` folder (Type `cd ..` if you are currently at the `build` folder) in the project run
+Run (from the build folder)
 
 ```
+    # Change to the parent folder which contains fmm_test.py
+    cd ..
     python fmm_test.py
 ```
 
