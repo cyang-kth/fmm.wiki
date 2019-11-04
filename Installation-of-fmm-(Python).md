@@ -6,7 +6,7 @@
 - swig 4.0.0
 - Python 2.7
 
-Install requirements with 
+Install requirements on Ubuntu with 
 ```
 sudo apt-get install swig python-dev
 ```
