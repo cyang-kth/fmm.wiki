@@ -2,7 +2,7 @@
 
 #### Requirements
 
-- Linux/Unix environment (tested on Ubuntu 14.04)
+- Linux/Unix environment (tested on Ubuntu 14.04) or Windows
 - swig 4.0.0
 - Python 2.7
 
