@@ -35,6 +35,8 @@ The output of program `fmm` is a CSV file containing the following information b
 - cpath： sequence of ids, the path traversed by the trajectory
 - tpath： sequence of ids, edges traversed between consecutive points, separated by `|`
 - mgeom： WKT Linestring, the geometry of the cpath
+- ep： sequence of floats, emission probability in HMM for each matched point
+- tp： sequence of floats, transition probability in HMM for two consecutive matched points
 
 By default, only `cpath` and `mgeom` are exported. The fields are illusrated by the image below. 
 
