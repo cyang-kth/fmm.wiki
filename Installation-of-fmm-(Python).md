@@ -2,7 +2,7 @@
 
 #### Requirements
 
-- Linux/Unix environment (tested on Ubuntu 14.04) or Windows (tested with Cygwin)
+- Linux/Unix environment (tested on Ubuntu 14.04), Windows (tested with Cygwin) and Mac.
 - swig 4.0.0
 - Python 2.7
 
@@ -16,6 +16,11 @@ or on Cygwin run
 apt-cyg install swig python-devel
 ```
 
+on Mac run
+
+```
+brew install swig
+```
 
 #### Installation
 
