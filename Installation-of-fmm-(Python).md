@@ -55,13 +55,19 @@ Run (from the `build` folder)
 
 ![Screenshot](https://i.ibb.co/Q7VGVG5/Screenshot-from-2019-11-04-14-30-16.png)
 
-### Common error with installation
+### Common error with the installation
 
-1. Run `python fmm_test.py` failure
+1. ImportError: No module named fmm
+
+```
+  File "fmm_test.py", line 1, in <module>
+    import fmm
+  ImportError: No module named fmm
+```
 
 Make sure that the `build` folder is added to the environment variable `PYTHONPATH` as shown above (step 2 of installation).
 
-If the error shows
+2. ImportError: dynamic module does not define init function (init_fmm)
 
 ```
 ImportError: dynamic module does not define init function (init_fmm)
