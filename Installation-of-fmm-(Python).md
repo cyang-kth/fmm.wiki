@@ -55,27 +55,35 @@ Run (from the `build` folder)
 
 ![Screenshot](https://i.ibb.co/Q7VGVG5/Screenshot-from-2019-11-04-14-30-16.png)
 
-#### Common error with installation
+### Common error with installation
 
-1. If an error pops as missing libpcre.so.1, we can copy from anaconda
+1. Run `python fmm_test.py` failure
+
+Make sure that the `build` folder is added to the environment variable `PYTHONPATH` as shown above (step 2 of installation).
+
+If the error shows
 
 ```
-sudo mv ~/anaconda2/lib/libpcre.so.* /usr/lib
+ImportError: dynamic module does not define init function (init_fmm)
 ```
 
-2. Run `python fmm_test.py` failure
-
-The problem could be multiple version of Python installed. Make sure that the
+it can be caused by multiple version of Python installed. Make sure that the
 default python version
 
 ```
 which python
 ```
 
-is the same as the Python library used in cmake build.
+is the same as the Python library used in cmake build. When the following command is executed, the Python location will be printed. 
 
 ```
 cmake ..  
+```
+
+If you have multiple version of Python installed, you can specify a specific version with
+
+```
+cmake .. -DPYTHON_LIBRARY=/anaconda2/lib/libpython2.7.dylib
 ```
 
 ### Reference
