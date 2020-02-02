@@ -81,6 +81,8 @@ fmm --ubodt ubodt.txt --network data/edges.shp --gps data/trips.csv --output mr.
 * --delta (optional) <double>: upperbound (3000.0)
 * --log_level (optional) <int>: log level (2)
 
+Example
+
 ```
 ubodt_gen --network data/edges.shp --output ubodt.txt --delta 4.0
 ```
