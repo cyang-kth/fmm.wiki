@@ -1,4 +1,4 @@
-### Configuration in XML format
+### XML file
 
 Two example configuration files are given in the [example](https://github.com/cyang-kth/fmm/tree/master/example) folder.
 
@@ -47,7 +47,7 @@ Two example configuration files are given in the [example](https://github.com/cy
             + all: all the above fields will be exported
         - file: the file to store map matching result, which is a CSV file
 
-### Configuration by argument
+### Argument list
 
 #### fmm argument lists:
 * --ubodt (required) <string>: Ubodt file name
