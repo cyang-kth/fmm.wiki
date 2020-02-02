@@ -2,7 +2,11 @@
 
 Two files should be prepared for the map matching program:
 
-1. GPS trajectory file: an ESRI shapefile (LineString) with an **ID field**. Each row stores a trajectory.
+1. GPS trajectory file: 
+
+* an ESRI shapefile (LineString) with an **id field**. Each feature stores a trajectory. The id field name will be specified by the user. 
+* a CSV file with a header row and columns separated by `;`. Each row stores a trajectory with geometry in WKT format. The id and geometry column name will be specified by the user. An example can be found at [trips.csv](https://github.com/cyang-kth/fmm/blob/master/example/data/trips.csv)
+
 2. Network file: an ESRI shapefile (LineString), each row stores a network edge with **ID, source and target fields**, which defines the topology of network graph.
 
 For more details, please to refer to the [ubodt configuration](#configuration-of-ubodt_gen) and [fmm configuration](#configuration-of-fmm).
