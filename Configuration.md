@@ -1,4 +1,4 @@
-### Configuration
+### Configuration in XML format
 
 Two example configuration files are given in the [example](https://github.com/cyang-kth/fmm/tree/master/example) folder.
 
@@ -46,3 +46,31 @@ Two example configuration files are given in the [example](https://github.com/cy
             + One or more elements in: ogeom, opath, error, offset, spdist, pgeom, cpath, tpath, mgeom. See [outout format](https://github.com/cyang-kth/fmm/wiki/Input-and-output#output-of-fmm) for details and [fmm_config.xml](https://github.com/cyang-kth/fmm/blob/master/example/fmm_config.xml) for an example
             + all: all the above fields will be exported
         - file: the file to store map matching result, which is a CSV file
+
+### Configuration by argument
+
+#### fmm argument lists:
+* --ubodt (required) <string>: Ubodt file name
+* --network (required) <string>: Network file name
+* --gps (required) <string>: GPS file name
+* --output (required) <string>: Output file name
+* --network_id (optional) <string>: Network id name (id)
+* --source (optional) <string>: Network source name (source)
+* --target (optional) <string>: Network target name (target)
+* --gps_id (optional) <string>: GPS id name (id)
+* --gps_geom (optional) <string>: GPS geometry name (geom)
+* --candidates (optional) <int>: number of candidates (8)
+* --radius (optional) <double>: search radius (300)
+* --error (optional) <double>: GPS error (50)
+* --pf (optional) <double>: penalty factor (0)
+* --log_level (optional) <int>: log level (2)
+* --output_fields (optional) <string>: Output fields, one or more in `opath,cpath,tpath,ogeom,mgeom,pgeom,offset,error,spdist,tp,ep,all`
+
+#### ubodt_gen argument lists:
+* --network (required) <string>: Network file name
+* --output (required) <string>: Output file name
+* --id (optional) <string>: Network id name (id)
+* --source (optional) <string>: Network source name (source)
+* --target (optional) <string>: Network target name (target)
+* --delta (optional) <double>: upperbound (3000.0)
+* --log_level (optional) <int>: log level (2)
