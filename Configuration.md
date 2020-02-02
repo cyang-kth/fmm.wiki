@@ -66,6 +66,12 @@ Two example configuration files are given in the [example](https://github.com/cy
 * --log_level (optional) <int>: log level (2)
 * --output_fields (optional) <string>: Output fields, one or more in `opath,cpath,tpath,ogeom,mgeom,pgeom,offset,error,spdist,tp,ep,all`
 
+Example:
+
+```
+fmm --ubodt ubodt.txt --network data/edges.shp --gps data/trips.csv --output mr.txt --candidates 4 --radius 0.4 --error 0.5
+```
+
 #### ubodt_gen argument lists:
 * --network (required) <string>: Network file name
 * --output (required) <string>: Output file name
@@ -74,3 +80,7 @@ Two example configuration files are given in the [example](https://github.com/cy
 * --target (optional) <string>: Network target name (target)
 * --delta (optional) <double>: upperbound (3000.0)
 * --log_level (optional) <int>: log level (2)
+
+```
+ubodt_gen --network data/edges.shp --output ubodt.txt --delta 4.0
+```
