@@ -40,13 +40,34 @@ These executable files will be copied into the `~/bin` path, which should be add
 
 Open a new terminal and type `fmm`, you should see the following output:
 
-    ------------ Fast map matching (FMM) ------------
-    ------------     Author: Can Yang    ------------
-    ------------   Version: 2017.11.11   ------------
-    ------------     Applicaton: fmm     ------------
-    No configuration file supplied
-    A configuration file is given in the example folder
-    Run `fmm config.xml`
+```
+------------ Fast map matching (FMM) ------------
+------------     Author: Can Yang    ------------
+------------   Version: 2020.01.31   ------------
+------------     Applicaton: fmm     ------------
+A configuration file is given in the example folder
+Run `fmm config.xml` or with arguments
+fmm argument lists:
+--ubodt (required) <string>: Ubodt file name
+--network (required) <string>: Network file name
+--gps (required) <string>: GPS file name
+--output (required) <string>: Output file name
+--network_id (optional) <string>: Network id name (id)
+--source (optional) <string>: Network source name (source)
+--target (optional) <string>: Network target name (target)
+--gps_id (optional) <string>: GPS id name (id)
+--gps_geom (optional) <string>: GPS geometry name (geom)
+--candidates (optional) <int>: number of candidates (8)
+--radius (optional) <double>: search radius (300)
+--error (optional) <double>: GPS error (50)
+--pf (optional) <double>: penalty factor (0)
+--log_level (optional) <int>: log level (2)
+--output_fields (optional) <string>: Output fields
+  opath,cpath,tpath,ogeom,mgeom,pgeom,
+  offset,error,spdist,tp,ep,all
+For xml configuration, check example folder
+------------    Program finished     ------------
+```
 
 To run the program, check [run map matching in C++](https://github.com/cyang-kth/fmm/wiki/Run-map-matching#run-map-matching-in-c). 
 
