@@ -12,6 +12,8 @@ Welcome to the fmm wiki!
     - [Python](https://github.com/cyang-kth/fmm/wiki/Run-map-matching#run-map-matching-in-python)
 - [Input and output](https://github.com/cyang-kth/fmm/wiki/Input-and-output)
 - [Configuration](https://github.com/cyang-kth/fmm/wiki/Configuration)
+    - [XML file](https://github.com/cyang-kth/fmm/wiki/Configuration#xml-file)
+    - [Arguement list](https://github.com/cyang-kth/fmm/wiki/Configuration#argument-list) 
 - [Example](https://github.com/cyang-kth/fmm/tree/master/example)
 - [Preprocessing](https://github.com/cyang-kth/fmm/wiki/Preprocessing)
 - [Performance](https://github.com/cyang-kth/fmm/wiki/Performance)
