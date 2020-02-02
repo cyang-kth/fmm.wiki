@@ -5,7 +5,7 @@ Two files should be prepared for the map matching program:
 1. GPS trajectory file: 
 
 * an ESRI shapefile (LineString) where each feature stores a trajectory. The id field name will be specified by the user. 
-* a CSV file with a header row and columns separated by `;`. Each row stores a trajectory with geometry in WKT format. The id and geometry column name will be specified by the user. An example can be found at [trips.csv](https://github.com/cyang-kth/fmm/blob/master/example/data/trips.csv)
+* a CSV file with a header row and columns separated by `;`. Each row stores a trajectory with geometry in [WKT linestring format](https://en.wikipedia.org/wiki/Well-known_text_representation_of_geometry). The id and geometry column name will be specified by the user. An example can be found at [trips.csv](https://github.com/cyang-kth/fmm/blob/master/example/data/trips.csv)
 
 2. Network file: an ESRI shapefile (LineString), each row stores a network edge with **ID, source and target fields**, which defines the topology of network graph.
 
