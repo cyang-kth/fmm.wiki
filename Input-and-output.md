@@ -34,6 +34,7 @@ The output of program `fmm` is a CSV file containing the following information b
 - opath： sequence of ids, edge matched to each point in trajectory
 - error： sequence of floats，distance from each point to its matched point
 - offset： sequence of floats， distance from the matched point to the start of the matched edge
+- length: sequence of floats， length of the matched edge for each point
 - spdist： sequence of floats, shortest path distances traversed between consecutive points
 - pgeom： WKT Linestring, a line connecting the matched points
 - cpath： sequence of ids, the path traversed by the trajectory
