@@ -5,8 +5,15 @@ The programs take configuration in xml format as input
     cd example
     # Run UBODT precomputation
     ubodt_gen ubodt_config.xml
+
+    # Run ubodt in command line
+    ubodt_gen --network data/edges.shp --id id --source source --target target --output ubodt.txt --delta 4.0    
+
     # Run map matching (Single processor)
     fmm fmm_config.xml
+
+    # Run fmm or fmm_omp in command line
+    fmm --ubodt ubodt.txt --network data/edges.shp --gps data/trips.csv --output mr.txt --candidates 4 --radius 0.4 --error 0.5
 
     # Run the parallelized version 
     ubodt_gen_omp ubodt_config.xml
