@@ -1,6 +1,6 @@
 ## Wiki of fmm has been moved https://fmm-wiki.github.io/
 
-This site is deprecated. 
+:warning: This site is out of date and deprecated. 
 
 ## Table of Contents
 
